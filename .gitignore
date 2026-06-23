@@ -1,0 +1,10 @@
+# 실제 비밀값이 든 환경 파일은 절대 커밋하지 않음
+.env
+.env.*
+!.env.example
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
